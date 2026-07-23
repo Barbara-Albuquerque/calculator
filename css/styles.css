@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Pathway+Extreme:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0; 
+  box-sizing: border-box;
+  font-family: "Pathway Extreme";
+}
+body {
+  height: 100vh;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffe1e6;
+}
+.container {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1/1.2;
+  display: flex;
+  flex-direction: row;
+  border: 3px #4b8067 solid;
+  border-radius: 30px;
+  padding: 20px;
+  gap: 6px;
+  flex-wrap: wrap;
+  text-align: center;
+  background-color: #c2ffb5;
+}
+.display {
+  flex-basis: 100%;
+  text-align: right;
+  font-size: 40px;
+  background-color: #ffb5c0;
+  border-radius: 10px;
+}
+.display p{
+  padding-right: 4px;
+  color: #810b3c;
+}
+.buttons {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 26px;
+  gap: 10px;
+}
+.operator,
+.number {
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  transition: 0.1s;
+  color: #ffe1e6;
+  padding: 8px;
+}
+.operator { 
+  background-color: #4b8067;
+}
+.number {
+  background-color: #73c599; 
+}
+.operator:hover,
+.number:hover {
+  transform: scale(1.04);
+}
+
+.result {
+  background-color: #ab2e62;
+}

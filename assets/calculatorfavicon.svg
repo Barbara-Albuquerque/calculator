@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Calculadora rosa</title>
+  <desc id="desc">Ícone de uma calculadora rosa com visor e botões.</desc>
+
+  <rect x="10" y="4" width="44" height="56" rx="10" fill="#f472b6"/>
+  <rect x="14" y="8" width="36" height="16" rx="5" fill="#831843"/>
+  <rect x="18" y="12" width="28" height="8" rx="2" fill="#fce7f3"/>
+
+  <g fill="#fff1f2">
+    <rect x="14" y="29" width="8" height="8" rx="2"/>
+    <rect x="28" y="29" width="8" height="8" rx="2"/>
+    <rect x="42" y="29" width="8" height="8" rx="2"/>
+
+    <rect x="14" y="41" width="8" height="8" rx="2"/>
+    <rect x="28" y="41" width="8" height="8" rx="2"/>
+    <rect x="42" y="41" width="8" height="15" rx="2"/>
+
+    <rect x="14" y="53" width="22" height="3" rx="1.5"/>
+  </g>
+
+  <circle cx="18" cy="33" r="1.5" fill="#be185d"/>
+  <circle cx="32" cy="33" r="1.5" fill="#be185d"/>
+  <path d="M46 31.5v3M44.5 33h3" stroke="#be185d" stroke-width="1.8" stroke-linecap="round"/>
+
+  <path d="M16.5 45h3" stroke="#be185d" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M30.5 43.5l3 3M33.5 43.5l-3 3" stroke="#be185d" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M44.5 48.5h3M44.5 52h3" stroke="#be185d" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
